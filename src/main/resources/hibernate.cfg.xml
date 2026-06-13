@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD//EN"
+        "http://hibernate.org/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+
+    <session-factory>
+
+        <!-- CONEXIÓN -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/gestionpedidos</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password"></property>
+
+        <!-- HIBERNATE -->
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+
+        <!-- LIMPIEZA DE CONSOLA -->
+        <property name="show_sql">false</property>
+        <property name="hibernate.format_sql">false</property>
+
+        <!-- ESQUEMA -->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <!-- ENTIDADES -->
+        <mapping class="org.example.gestorpedidoshibernate.domain.Usuario.Usuario"/>
+        <mapping class="org.example.gestorpedidoshibernate.domain.Pedido.Pedido"/>
+        <mapping class="org.example.gestorpedidoshibernate.domain.Items.Item"/>
+        <mapping class="org.example.gestorpedidoshibernate.domain.Productos.Productos"/>
+
+    </session-factory>
+
+</hibernate-configuration>
